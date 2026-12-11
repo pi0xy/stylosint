@@ -1,6 +1,6 @@
 import re
 
-def tokeniser(text):
+def tokenize(text):
     text = text.lower().replace("’", "'")
     tokens = (m.strip("'") for m in re.findall(r"[a-z']+", text))
     return [t for t in tokens if t]
